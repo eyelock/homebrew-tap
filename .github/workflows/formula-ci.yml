@@ -79,17 +79,8 @@ jobs:
         os: [macos-latest, ubuntu-latest]
         formula: ${{ fromJSON(needs.changed.outputs.matrix).formula }}
     steps:
-      - uses: Homebrew/actions/setup-homebrew@9938643fc0d849caeb9950072e7d54294e160eb2  # main
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
-        with:
-          path: tap-src
-      - name: Tap this checkout
-        run: |
-          set -euo pipefail
-          tap_dir="$(brew --repository)/Library/Taps/eyelock/homebrew-tap"
-          mkdir -p "$(dirname "$tap_dir")"
-          rm -rf "$tap_dir"
-          mv tap-src "$tap_dir"
+      - uses: Homebrew/actions/setup-homebrew@9938643fc0d849caeb9950072e7d54294e160eb2  # main
       - name: Style
         run: brew style eyelock/tap/${{ matrix.formula }}
       - name: Audit
