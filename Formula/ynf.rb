@@ -5,13 +5,12 @@
 class Ynf < Formula
   desc "Your named factory: the event-driven outer loop around agent runs"
   homepage "https://github.com/eyelock/ynf"
-  version "0.4.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/eyelock/ynf/releases/download/v0.4.4/ynf_0.4.4_darwin_amd64.tar.gz"
-      sha256 "cd6cb145c024c4a8cbf04addefdd819114ac5b62946133a4eaf26fbc3aa7b138"
+      url "https://github.com/eyelock/ynf/releases/download/v0.5.0/ynf_0.5.0_darwin_amd64.tar.gz"
+      sha256 "a4a5d14f47548d672ec67a1c6ddaefe4caf04242afeb9e5abb732ae12c18d20f"
 
       define_method(:install) do
         bin.install "ynf"
@@ -19,8 +18,8 @@ class Ynf < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/eyelock/ynf/releases/download/v0.4.4/ynf_0.4.4_darwin_arm64.tar.gz"
-      sha256 "cc3067afa1496a29ce5b25552811b95545fa8e4ddcef549b02f3a6f67fe17f3d"
+      url "https://github.com/eyelock/ynf/releases/download/v0.5.0/ynf_0.5.0_darwin_arm64.tar.gz"
+      sha256 "bca167492136ebaf6e40b1fe63df440aa49fa6d30e54d8f9ca6b346d4c8d4340"
 
       define_method(:install) do
         bin.install "ynf"
@@ -31,16 +30,16 @@ class Ynf < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eyelock/ynf/releases/download/v0.4.4/ynf_0.4.4_linux_amd64.tar.gz"
-      sha256 "5fee3a2ac8879630df57963309b029ba40d68167deaf9969cee991eb7af4f585"
+      url "https://github.com/eyelock/ynf/releases/download/v0.5.0/ynf_0.5.0_linux_amd64.tar.gz"
+      sha256 "7f3615ff20c013b30b69bf6777607a6087aa59b3e0dfba5e233d6a892c4fe505"
       define_method(:install) do
         bin.install "ynf"
         libexec.install Dir["libexec/*"]
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eyelock/ynf/releases/download/v0.4.4/ynf_0.4.4_linux_arm64.tar.gz"
-      sha256 "0617945ad1e808092d060284ad777f2ed8befdc821661160451ed2449526cd9c"
+      url "https://github.com/eyelock/ynf/releases/download/v0.5.0/ynf_0.5.0_linux_arm64.tar.gz"
+      sha256 "4b6ccf779feb92eb945cedc6fc1db5bb738c6f25976bee4058d5f44322dbb1d4"
       define_method(:install) do
         bin.install "ynf"
         libexec.install Dir["libexec/*"]
@@ -49,6 +48,6 @@ class Ynf < Formula
   end
 
   test do
-    system "#{bin}/ynf", "version"
+    system bin/"ynf", "version"
   end
 end
