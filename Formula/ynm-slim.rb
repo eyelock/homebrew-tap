@@ -5,9 +5,9 @@
 class YnmSlim < Formula
   desc "Your named memory: agent memory in git notes over MCP and CLI"
   homepage "https://github.com/eyelock/ynm"
-  url "https://github.com/eyelock/ynm/releases/download/v0.6.4/ynm_0.6.4_slim.tar.gz"
-  sha256 "7181973fd25d1ca0855e7ce5272ec444a9ce554c50a35c750f9c15e1a3850322"
-  version "0.6.4"
+  url "https://github.com/eyelock/ynm/releases/download/v0.6.5/ynm_0.6.5_slim.tar.gz"
+  sha256 "432f6d8e9979c3b99e5967762278b70222ec18331e77b4632b68ddef2446c3e8"
+  version "0.6.5"
   license "MIT"
 
   depends_on "git"
