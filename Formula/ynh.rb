@@ -5,13 +5,12 @@
 class Ynh < Formula
   desc "Harness template manager for AI coding assistants"
   homepage "https://github.com/eyelock/ynh"
-  version "0.18.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/eyelock/ynh/releases/download/v0.18.2/ynh_0.18.2_darwin_amd64.tar.gz"
-      sha256 "dd7abbc10512ccea2f4376f379a64911c6935446c36b159b2f99bb8249418fbe"
+      url "https://github.com/eyelock/ynh/releases/download/v0.19.0/ynh_0.19.0_darwin_amd64.tar.gz"
+      sha256 "aa80d1b36b7dd2f4d88eee2fc8864eaa31026d316a8beea50d582a154672b462"
 
       define_method(:install) do
         bin.install "ynh"
@@ -19,8 +18,8 @@ class Ynh < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/eyelock/ynh/releases/download/v0.18.2/ynh_0.18.2_darwin_arm64.tar.gz"
-      sha256 "dd18a0cabcf16df9c3ab40e28099d6e544e1b1c5357ccd13cbd33aa90162f8cb"
+      url "https://github.com/eyelock/ynh/releases/download/v0.19.0/ynh_0.19.0_darwin_arm64.tar.gz"
+      sha256 "d5df09dcac34c01567bdf8fac05d7b4a03a571dbd586ffa83f3aa6ba34d3c2a0"
 
       define_method(:install) do
         bin.install "ynh"
@@ -31,16 +30,16 @@ class Ynh < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eyelock/ynh/releases/download/v0.18.2/ynh_0.18.2_linux_amd64.tar.gz"
-      sha256 "94e7a4448d8d728abe4013b509b44593f540146623e94bea079c59e0225a9b68"
+      url "https://github.com/eyelock/ynh/releases/download/v0.19.0/ynh_0.19.0_linux_amd64.tar.gz"
+      sha256 "fd20d604da56c480ff88ca70426a8d4b6c7932dc729670836e2220c4695377be"
       define_method(:install) do
         bin.install "ynh"
         bin.install "ynd"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eyelock/ynh/releases/download/v0.18.2/ynh_0.18.2_linux_arm64.tar.gz"
-      sha256 "81d16f68c4244abac9e34ea13993d01b6396dbc7a53266b41495bacd7dc2b746"
+      url "https://github.com/eyelock/ynh/releases/download/v0.19.0/ynh_0.19.0_linux_arm64.tar.gz"
+      sha256 "362024ee209025428ed2f24e91f5eceee2193a35057729b96f121aad9e4c1c6b"
       define_method(:install) do
         bin.install "ynh"
         bin.install "ynd"
@@ -49,7 +48,7 @@ class Ynh < Formula
   end
 
   test do
-    system "#{bin}/ynh", "version"
-    system "#{bin}/ynd", "version"
+    system bin/"ynh", "version"
+    system bin/"ynd", "version"
   end
 end
