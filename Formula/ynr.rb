@@ -5,21 +5,20 @@
 class Ynr < Formula
   desc "Your named reporting: the observation plane for the ynh, ynm and ynf factory"
   homepage "https://github.com/eyelock/ynr"
-  version "0.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/eyelock/ynr/releases/download/v0.6.0/ynr-full_0.6.0_darwin_amd64.tar.gz"
-      sha256 "67b6f06a230e392a18b15e85ffae2fc79cc0e3ae3ec1098faca833c0d5c933f3"
+      url "https://github.com/eyelock/ynr/releases/download/v0.6.1/ynr-full_0.6.1_darwin_amd64.tar.gz"
+      sha256 "aadc818ac6e497b2081eec6b4acee58c55925643600575c241822b90fef645ba"
 
       define_method(:install) do
         bin.install "ynr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/eyelock/ynr/releases/download/v0.6.0/ynr-full_0.6.0_darwin_arm64.tar.gz"
-      sha256 "2824fd78b834413d5c988e4d872dc9f1ed9731395bedc2428408a49d3c32e865"
+      url "https://github.com/eyelock/ynr/releases/download/v0.6.1/ynr-full_0.6.1_darwin_arm64.tar.gz"
+      sha256 "c6eeb0bd92669d0fdba1c61637d8b42edaa753eb0ef82ebf2d903b8166a09a66"
 
       define_method(:install) do
         bin.install "ynr"
@@ -29,15 +28,15 @@ class Ynr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eyelock/ynr/releases/download/v0.6.0/ynr-full_0.6.0_linux_amd64.tar.gz"
-      sha256 "92ecd16b6f9d6a3091f7b7ab59ef39ac7fd5ad8c5238a32b3fad1782ed45f486"
+      url "https://github.com/eyelock/ynr/releases/download/v0.6.1/ynr-full_0.6.1_linux_amd64.tar.gz"
+      sha256 "4959e7e3f333292928a9de2da22f7a858b3eefe56baa6f6eadcee47a21a7c9a1"
       define_method(:install) do
         bin.install "ynr"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eyelock/ynr/releases/download/v0.6.0/ynr-full_0.6.0_linux_arm64.tar.gz"
-      sha256 "6f268b0b8cfe06d94d13749cfb500e68fb68470176bdada2a906ad26afb4aea9"
+      url "https://github.com/eyelock/ynr/releases/download/v0.6.1/ynr-full_0.6.1_linux_arm64.tar.gz"
+      sha256 "0501d51360da002585943e6735ddc4f766739d63fb5e6b4ef68133a0bc53a0c9"
       define_method(:install) do
         bin.install "ynr"
       end
@@ -45,6 +44,6 @@ class Ynr < Formula
   end
 
   test do
-    system "#{bin}/ynr", "version"
+    system bin/"ynr", "version"
   end
 end
