@@ -9,8 +9,8 @@ class Ynf < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/eyelock/ynf/releases/download/v0.5.0/ynf_0.5.0_darwin_amd64.tar.gz"
-      sha256 "a4a5d14f47548d672ec67a1c6ddaefe4caf04242afeb9e5abb732ae12c18d20f"
+      url "https://github.com/eyelock/ynf/releases/download/v0.6.0/ynf_0.6.0_darwin_amd64.tar.gz"
+      sha256 "0c9e0dfb3cbbc4cb06fa0701b48f1f630ae41a16459be1a7ac00a3afe06e02a1"
 
       define_method(:install) do
         bin.install "ynf"
@@ -18,8 +18,8 @@ class Ynf < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/eyelock/ynf/releases/download/v0.5.0/ynf_0.5.0_darwin_arm64.tar.gz"
-      sha256 "bca167492136ebaf6e40b1fe63df440aa49fa6d30e54d8f9ca6b346d4c8d4340"
+      url "https://github.com/eyelock/ynf/releases/download/v0.6.0/ynf_0.6.0_darwin_arm64.tar.gz"
+      sha256 "af49887b17bc209dbd8d06dab568ed247526c96eb9524af75457cb6e7fd2e987"
 
       define_method(:install) do
         bin.install "ynf"
@@ -30,16 +30,16 @@ class Ynf < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eyelock/ynf/releases/download/v0.5.0/ynf_0.5.0_linux_amd64.tar.gz"
-      sha256 "7f3615ff20c013b30b69bf6777607a6087aa59b3e0dfba5e233d6a892c4fe505"
+      url "https://github.com/eyelock/ynf/releases/download/v0.6.0/ynf_0.6.0_linux_amd64.tar.gz"
+      sha256 "e56170a29bf70dbb7dfa6004f96c517ab62ab0c3e7217a6c60adc1de13e8a0cb"
       define_method(:install) do
         bin.install "ynf"
         libexec.install Dir["libexec/*"]
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eyelock/ynf/releases/download/v0.5.0/ynf_0.5.0_linux_arm64.tar.gz"
-      sha256 "4b6ccf779feb92eb945cedc6fc1db5bb738c6f25976bee4058d5f44322dbb1d4"
+      url "https://github.com/eyelock/ynf/releases/download/v0.6.0/ynf_0.6.0_linux_arm64.tar.gz"
+      sha256 "8fedace5724e52b490e7c655da1c58f9e486031c63fef0be1ec98dfc9c28eb27"
       define_method(:install) do
         bin.install "ynf"
         libexec.install Dir["libexec/*"]
