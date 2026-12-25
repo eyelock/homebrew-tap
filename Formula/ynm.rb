@@ -5,7 +5,7 @@
 class Ynm < Formula
   desc "Your named memory: agent memory in git notes over MCP and CLI"
   homepage "https://github.com/eyelock/ynm"
-  version "0.6.6"
+  version "0.6.7"
   license "MIT"
 
   depends_on "git"
@@ -14,16 +14,16 @@ class Ynm < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/eyelock/ynm/releases/download/v0.6.6/ynm_0.6.6_darwin_amd64.tar.gz"
-      sha256 "3b1fefde026c8982f1e4c3f72053a4a5221d0e416a9caa5a3eb70d7d52002097"
+      url "https://github.com/eyelock/ynm/releases/download/v0.6.7/ynm_0.6.7_darwin_amd64.tar.gz"
+      sha256 "7480afd771ba68eb6ad060ee21f9a55136e717c5863f28646f0a09c846d287a4"
 
       define_method(:install) do
         bin.install "ynm"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/eyelock/ynm/releases/download/v0.6.6/ynm_0.6.6_darwin_arm64.tar.gz"
-      sha256 "a23e268dc43fc2ba82d4d39a4c7554006a4afd95930b429018866bb62c66475e"
+      url "https://github.com/eyelock/ynm/releases/download/v0.6.7/ynm_0.6.7_darwin_arm64.tar.gz"
+      sha256 "be8c9c2b4904549c4eb07ed4cf76fa93b2e869a9aed9c103d3579f99d48dfd2d"
 
       define_method(:install) do
         bin.install "ynm"
@@ -33,16 +33,16 @@ class Ynm < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eyelock/ynm/releases/download/v0.6.6/ynm_0.6.6_linux_amd64.tar.gz"
-      sha256 "02344cf4f0e418a0d10de4ddace3f08c66b05a4bbbbc289fdb88a2a7a959b103"
+      url "https://github.com/eyelock/ynm/releases/download/v0.6.7/ynm_0.6.7_linux_amd64.tar.gz"
+      sha256 "c65ef2935a4f0e4c2e5eb1f4c980f83c0e59c30bdc7bf54481e5f2ca7129539f"
 
       define_method(:install) do
         bin.install "ynm"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eyelock/ynm/releases/download/v0.6.6/ynm_0.6.6_linux_arm64.tar.gz"
-      sha256 "3f9be19fd70285a93c008794811ffb35644c8e0fe199117dd2721672b65b2a09"
+      url "https://github.com/eyelock/ynm/releases/download/v0.6.7/ynm_0.6.7_linux_arm64.tar.gz"
+      sha256 "e0539c430c6fce15943a1cac2321fc1bcaf388a9523d56abc04d7f488a9f2229"
 
       define_method(:install) do
         bin.install "ynm"
