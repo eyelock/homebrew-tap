@@ -9,8 +9,8 @@ class Ynh < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/eyelock/ynh/releases/download/v0.19.3/ynh_0.19.3_darwin_amd64.tar.gz"
-      sha256 "22fe920ea61f7253176600c81797f488fa4d75e0c3720dc0d965129b7fb08627"
+      url "https://github.com/eyelock/ynh/releases/download/v0.19.4/ynh_0.19.4_darwin_amd64.tar.gz"
+      sha256 "0322cf3d0fd753b29ace966279d937e5b15f015053d387831fbfbc6188240a0d"
 
       define_method(:install) do
         bin.install "ynh"
@@ -18,8 +18,8 @@ class Ynh < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/eyelock/ynh/releases/download/v0.19.3/ynh_0.19.3_darwin_arm64.tar.gz"
-      sha256 "b88934a523b0d35a26f0f10f0ce8340db8c6134121db8a7ebf7fa6f774aa97fd"
+      url "https://github.com/eyelock/ynh/releases/download/v0.19.4/ynh_0.19.4_darwin_arm64.tar.gz"
+      sha256 "484ad718f27f0e50d5fe592237b0a07fd1d41325abf4c8b8bbd491a3dea6607c"
 
       define_method(:install) do
         bin.install "ynh"
@@ -30,16 +30,16 @@ class Ynh < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eyelock/ynh/releases/download/v0.19.3/ynh_0.19.3_linux_amd64.tar.gz"
-      sha256 "3b1f0d8d6d40845854c535e7a58a166bf6b7d0878c8cd34f159ee410ea3621c8"
+      url "https://github.com/eyelock/ynh/releases/download/v0.19.4/ynh_0.19.4_linux_amd64.tar.gz"
+      sha256 "42d24a21cf3c1f2548df12efeebec2e546da4210903ada705e339cd30d6ee480"
       define_method(:install) do
         bin.install "ynh"
         bin.install "ynd"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eyelock/ynh/releases/download/v0.19.3/ynh_0.19.3_linux_arm64.tar.gz"
-      sha256 "3dc9f9548815718cc1c42fb71bc8fe041a72a7447f8389da4d0756f921fe7a56"
+      url "https://github.com/eyelock/ynh/releases/download/v0.19.4/ynh_0.19.4_linux_arm64.tar.gz"
+      sha256 "08da4f297a6ac620e92915bbd4ea7d7750c8cdf5f76fce8640bf9203a12e50fa"
       define_method(:install) do
         bin.install "ynh"
         bin.install "ynd"
