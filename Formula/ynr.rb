@@ -9,16 +9,16 @@ class Ynr < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/eyelock/ynr/releases/download/v0.7.0/ynr-full_0.7.0_darwin_amd64.tar.gz"
-      sha256 "cf95483243aa7f70c9ef06b559a9bd351264bbafe20ad40f1989796e95279c9b"
+      url "https://github.com/eyelock/ynr/releases/download/v0.7.1/ynr-full_0.7.1_darwin_amd64.tar.gz"
+      sha256 "cd0aab8f696492bf87826970aa2582f5efc7cf6823ac536ea57daed21ffd5e35"
 
       define_method(:install) do
         bin.install "ynr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/eyelock/ynr/releases/download/v0.7.0/ynr-full_0.7.0_darwin_arm64.tar.gz"
-      sha256 "695a886064b02ce7a9bb0c283c4c32960d0db6136c09048deb090da0d2061d97"
+      url "https://github.com/eyelock/ynr/releases/download/v0.7.1/ynr-full_0.7.1_darwin_arm64.tar.gz"
+      sha256 "ac3d47c524754147b77445a8ac1fe27551b1d71dff5b6f45196987d2bc73e7eb"
 
       define_method(:install) do
         bin.install "ynr"
@@ -28,15 +28,15 @@ class Ynr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eyelock/ynr/releases/download/v0.7.0/ynr-full_0.7.0_linux_amd64.tar.gz"
-      sha256 "599034ca49d0231bbace149fc13ff7c92848edbf9dc66342af88ee1ddfe32b11"
+      url "https://github.com/eyelock/ynr/releases/download/v0.7.1/ynr-full_0.7.1_linux_amd64.tar.gz"
+      sha256 "ebaa5d188d10dad435efa8b7336baf4aef6b453af98284023c834dd38e8e0bdf"
       define_method(:install) do
         bin.install "ynr"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eyelock/ynr/releases/download/v0.7.0/ynr-full_0.7.0_linux_arm64.tar.gz"
-      sha256 "9e50efbcdd02c2cc7270473e482a2c2ac3b29cf57a6d72536a6bc9bb45325ba0"
+      url "https://github.com/eyelock/ynr/releases/download/v0.7.1/ynr-full_0.7.1_linux_arm64.tar.gz"
+      sha256 "ebe00810cc9d43999a2672560aaaa5ee0a800cc04ebc1fddee3e90088b747fb2"
       define_method(:install) do
         bin.install "ynr"
       end
