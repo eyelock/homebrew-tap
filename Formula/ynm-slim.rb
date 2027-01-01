@@ -5,9 +5,8 @@
 class YnmSlim < Formula
   desc "Your named memory: agent memory in git notes over MCP and CLI"
   homepage "https://github.com/eyelock/ynm"
-  url "https://github.com/eyelock/ynm/releases/download/v0.6.8/ynm_0.6.8_slim.tar.gz"
-  sha256 "4580efc1b5002c654636f579b23fc5ead74087504c571a15eacf177b4aeebfb9"
-  version "0.6.8"
+  url "https://github.com/eyelock/ynm/releases/download/v0.7.0/ynm_0.7.0_slim.tar.gz"
+  sha256 "ed1f89f543729d19fa6b7cca9dfb8d5808f9f88e3352184b827bfa92c5be096f"
   license "MIT"
 
   depends_on "git"
@@ -20,11 +19,11 @@ class YnmSlim < Formula
     bin.install "bin/ynm"
     # Run on Homebrew's node, whatever node is first on PATH.
     inreplace bin/"ynm", 'node="${YNM_NODE:-node}"',
-              "node=\"\${YNM_NODE:-#{Formula["node"].opt_bin}/node}\""
+              "node=\"${YNM_NODE:-#{formula_opt_bin("node")}/node}\""
   end
 
   test do
     assert_match "@ynm/cli/#{version}", shell_output("#{bin}/ynm --version")
-    system "#{bin}/ynm", "serve", "--help"
+    system bin/"ynm", "serve", "--help"
   end
 end

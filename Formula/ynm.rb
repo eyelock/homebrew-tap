@@ -5,25 +5,22 @@
 class Ynm < Formula
   desc "Your named memory: agent memory in git notes over MCP and CLI"
   homepage "https://github.com/eyelock/ynm"
-  version "0.6.8"
   license "MIT"
 
   depends_on "git"
 
-  conflicts_with "ynm-slim", because: "both install a `ynm` executable"
-
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/eyelock/ynm/releases/download/v0.6.8/ynm_0.6.8_darwin_amd64.tar.gz"
-      sha256 "d92a8f5fe29d8b3adc3054daa0606e75987d03f30f8a836f8f919354c5ab1e0c"
+      url "https://github.com/eyelock/ynm/releases/download/v0.7.0/ynm_0.7.0_darwin_amd64.tar.gz"
+      sha256 "6b194621cb6441052d0c0b6e94411998dab8f82cf241bf4703ebcabc494432d8"
 
       define_method(:install) do
         bin.install "ynm"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/eyelock/ynm/releases/download/v0.6.8/ynm_0.6.8_darwin_arm64.tar.gz"
-      sha256 "840bbcc38add93b9f2c7a4bddb7ee4e6925149cabb4b8e6d72237f324101ba72"
+      url "https://github.com/eyelock/ynm/releases/download/v0.7.0/ynm_0.7.0_darwin_arm64.tar.gz"
+      sha256 "d098c34840a0d3d1f22acc5a67c0000ccf6074bfcfc0de514847145cffcbc434"
 
       define_method(:install) do
         bin.install "ynm"
@@ -33,16 +30,16 @@ class Ynm < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eyelock/ynm/releases/download/v0.6.8/ynm_0.6.8_linux_amd64.tar.gz"
-      sha256 "8be9fc1d61919e540cf8facc60ac4816d1c1c1390c3c16f9b3ebba5febd16154"
+      url "https://github.com/eyelock/ynm/releases/download/v0.7.0/ynm_0.7.0_linux_amd64.tar.gz"
+      sha256 "85a292057053a407fa4770ce7249d25c039dc89ffada810dc4d7ac05924e575f"
 
       define_method(:install) do
         bin.install "ynm"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eyelock/ynm/releases/download/v0.6.8/ynm_0.6.8_linux_arm64.tar.gz"
-      sha256 "f1cc403678e923781a02b4929960128c47077ec9f90e591496d805332dd53d0d"
+      url "https://github.com/eyelock/ynm/releases/download/v0.7.0/ynm_0.7.0_linux_arm64.tar.gz"
+      sha256 "970c9030ca88529041d9999272a425bb796f478404bc252f3a573f5a46241737"
 
       define_method(:install) do
         bin.install "ynm"
@@ -50,8 +47,10 @@ class Ynm < Formula
     end
   end
 
+  conflicts_with "ynm-slim", because: "both install a `ynm` executable"
+
   test do
     assert_match "@ynm/cli/#{version}", shell_output("#{bin}/ynm --version")
-    system "#{bin}/ynm", "serve", "--help"
+    system bin/"ynm", "serve", "--help"
   end
 end
