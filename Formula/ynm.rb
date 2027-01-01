@@ -11,16 +11,16 @@ class Ynm < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/eyelock/ynm/releases/download/v0.7.0/ynm_0.7.0_darwin_amd64.tar.gz"
-      sha256 "6b194621cb6441052d0c0b6e94411998dab8f82cf241bf4703ebcabc494432d8"
+      url "https://github.com/eyelock/ynm/releases/download/v0.7.1/ynm_0.7.1_darwin_amd64.tar.gz"
+      sha256 "4870442c3c6fbadbbcbacba21312f971dc10e2f4f6272eb08508010b1ec43b4a"
 
       define_method(:install) do
         bin.install "ynm"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/eyelock/ynm/releases/download/v0.7.0/ynm_0.7.0_darwin_arm64.tar.gz"
-      sha256 "d098c34840a0d3d1f22acc5a67c0000ccf6074bfcfc0de514847145cffcbc434"
+      url "https://github.com/eyelock/ynm/releases/download/v0.7.1/ynm_0.7.1_darwin_arm64.tar.gz"
+      sha256 "8f7d15c318bae769937fb15faf529dd76b0108c740ca64dc06d94e52fb006d9e"
 
       define_method(:install) do
         bin.install "ynm"
@@ -30,16 +30,16 @@ class Ynm < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eyelock/ynm/releases/download/v0.7.0/ynm_0.7.0_linux_amd64.tar.gz"
-      sha256 "85a292057053a407fa4770ce7249d25c039dc89ffada810dc4d7ac05924e575f"
+      url "https://github.com/eyelock/ynm/releases/download/v0.7.1/ynm_0.7.1_linux_amd64.tar.gz"
+      sha256 "1e0d8b4e6723a0f7e4f17625ebec03282a25b8ba5747c622ae8ed15e75c23196"
 
       define_method(:install) do
         bin.install "ynm"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eyelock/ynm/releases/download/v0.7.0/ynm_0.7.0_linux_arm64.tar.gz"
-      sha256 "970c9030ca88529041d9999272a425bb796f478404bc252f3a573f5a46241737"
+      url "https://github.com/eyelock/ynm/releases/download/v0.7.1/ynm_0.7.1_linux_arm64.tar.gz"
+      sha256 "3ac37686a4b15f1b2e1b0da414637fb35b5f51975af23c6f8413778fa4c1fc1a"
 
       define_method(:install) do
         bin.install "ynm"
